@@ -63,8 +63,8 @@ The Customizer is its own window; its keys apply while it is in front. The tool 
 |---|---|
 | Cmd-F | Go to the search field (it also searches role names) |
 | Down arrow (in the search field) | Go to the list |
-| Up / Down | Move through clips; Final Cut's playhead follows |
-| Return | Move the playhead to the selected clip again |
+| Up / Down | Move through clips; Final Cut's playhead follows and the clip is selected in the timeline |
+| Return | Move the playhead to the selected clip again (and select it) |
 
 Final Cut Pro has its own shortcuts and may use a key before the panel sees it; the keys above are the ones the
 panel takes first when it is the active window.

@@ -142,11 +142,15 @@ step and nothing that can go stale.
 - What actually changed on a clip - Blend Mode, Transform, Retime speed,
   Crop, and more - described in plain language, not raw values.
 
-### Playhead sync
+### Playhead sync and selection
 
-Select a clip in the list and Final Cut's playhead jumps to it. Move Final
-Cut's own playhead and the matching row selects itself automatically -
-the list always shows where you are.
+Click a clip in the list and Final Cut's playhead jumps to it **and the clip
+is selected in the timeline**, including clips inside a storyline. A small
+helper inside Turnover, *Turnover Helper*, does the selecting; macOS asks you
+once to allow it, and the panel has a button for that. Move Final Cut's own
+playhead and the matching row selects itself, and a thin line in the list
+marks where the playhead is. See the
+[Timeline Index+ Guide](docs/timeline-index-extension.md) for the details.
 
 ### CSV Export
 
@@ -222,7 +226,8 @@ Turnover Standalone.
   following, CSV export, and analysis-cache checking.
 - [Keyboard Shortcuts](docs/keyboard-shortcuts.md): every shortcut in the main
   window, the Burn-In Customizer and Timeline Index+.
-- Release notes: [v1.5.2](docs/release-notes-v1.5.2.md) ·
+- Release notes: [v1.5.3](docs/release-notes-v1.5.3.md) ·
+  [v1.5.2](docs/release-notes-v1.5.2.md) ·
   [v1.5.1](docs/release-notes-v1.5.1.md) ·
   [v1.5.0](docs/release-notes-v1.5.0.md) ·
   [v1.4.3](docs/release-notes-v1.4.3.md) ·

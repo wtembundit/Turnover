@@ -16,8 +16,8 @@ and keeps its highlight steady.
   as soon as you switch it on. Until then Locate works as before and just moves the playhead. See the
   [Timeline Index+ Guide](https://github.com/wtembundit/Turnover/blob/main/docs/timeline-index-extension.md).
 - **Storylines.** Final Cut Pro does not let other apps see what is inside a storyline, so these clips are reached with
-  Final Cut's own Select Above/Below commands, which needs the **Inspector** to be showing. If the exact clip cannot
-  be confirmed (the Inspector is hidden, or the row is a gap inside the storyline), the whole storyline is selected
+  Final Cut's own Select Above/Below commands, which needs the **Inspector** to be showing. A gap inside a storyline is
+  selected too. If the exact clip cannot be confirmed (the Inspector is hidden, say), the whole storyline is selected
   instead, and the status line says so.
 - **Each clip is listed once.** A clip with other clips connected to it (a sound effect on a shot, for example) was
   listed twice: once under its own name and once under the name of its media file, which could not be found in the
@@ -31,3 +31,6 @@ and keeps its highlight steady.
 
 This release changes Timeline Index+ and adds Turnover Helper inside the app. The Turnover tools are unchanged; the
 guides now cover every tool and its settings, and there is a Data Burn-In manual.
+
+*Re-issued the same day: the first build of v1.5.3 selected the whole storyline instead of a gap inside it. Only the
+first few minutes of downloads had that build.*

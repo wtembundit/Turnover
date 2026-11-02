@@ -128,8 +128,8 @@ chose Don't Allow, switch Turnover Helper on in the same list yourself.
 
 **Storylines.** Final Cut Pro does not let other apps see inside a storyline, so Turnover Helper reaches these clips
 with Final Cut's own Select Above/Below commands. That needs the **Inspector** to be showing, since it is how the
-clip is checked. If the exact clip cannot be confirmed (the Inspector is hidden, or the row is a gap inside the
-storyline), the whole storyline is selected and the status line tells you.
+clip is checked (a gap inside a storyline is selected too). If the exact clip cannot be confirmed (the Inspector is
+hidden, say), the whole storyline is selected and the status line tells you.
 
 **The playhead line.** A thin line in the list shows where the playhead is, above the rows that start at the
 playhead, as in Final Cut's own Index. The highlighted row is the clip you selected, so the two can differ when
@@ -248,7 +248,7 @@ Metadata, Enabled, Features, Details, Title Text, Role, Audio Channel Roles`
 - Selecting in the timeline cannot read back which clip *you* selected there: the list
   follows the playhead for that, so when several clips start on the same frame the
   highlight can sit on another of them. Selecting a clip inside a storyline needs the
-  Inspector showing, and a gap inside a storyline selects the storyline.
+  Inspector showing; without it the whole storyline is selected.
 - Optical Flow, Machine Learning retime, Magnetic Mask, and Auto Mask
   analysis-cache checks are aggregate-only (see "Analysis Cache Check"
   above) - this is a confirmed limit of what Final Cut Pro's own cache

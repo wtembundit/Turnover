@@ -10,6 +10,14 @@ Every tool can be opened and run from the keyboard (Cmd-1 to Cmd-9, Cmd-R ...); 
 
 Drag an FCPXML, an FCPXMLD or a project from Final Cut Pro into the window (or use **Choose File**), choose a tool in the sidebar, check the settings shown for it, then **Run**. Tools that return a project to Final Cut Pro also offer **Send to Final Cut Pro**; the others save a file.
 
+**Reading a project from a library (Final Cut Pro 13 or later).** Instead of exporting, choose **Or read a project
+from a library...**, pick the `.fcpbundle` and then the project. Turnover has Final Cut Pro's own command line tool
+write the FCPXML from a temporary copy of the library's databases, so the library is not changed, and adds your custom
+metadata fields. Reading takes about 15 seconds or more (it starts as soon as the library is chosen); another project
+of the same library is then quick, until the library changes. A library that still has to be updated is reported:
+open it in Final Cut Pro first, which updates it. If a project is missing from the result, open it once in Final Cut
+Pro. With an earlier Final Cut Pro, use an exported FCPXML.
+
 The sidebar has two tabs:
 
 - **Turnover:** Conform Prep, Data Burn-In, Marker.
@@ -249,6 +257,8 @@ Important notes:
 
 - The reference movie must start at the same timecode as the timeline, or thumbnails will land on the wrong frames.
 - Timelines with heavy overlap should be checked after export to confirm the source ranges are correct.
+- Connected clips count wherever Final Cut Pro shows them: on a gap, past the end or before the start of the clip
+  they hang on, and inside connected storylines.
 - `VFX Shot List` and `VFX Pull EDL` should resolve the same VFX shot set. Both tools use markers as anchors and `VFX NAMING` titles or captions as the source of VFX number, note, and visible range.
 
 ## 🧾 VFX Pull EDL

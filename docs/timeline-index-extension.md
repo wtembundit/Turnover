@@ -15,8 +15,10 @@ Timeline Index+) and stays in sync with whichever project is open.
 Common uses:
 
 - See every clip on the active timeline in one list - ordinary clips, sync
-  clips, multicam clips/angles, compound clips, storylines, gaps, transitions,
-  titles, and generators - not just clips with a tracked effect.
+  clips, multicam clips, compound clips, still images, storylines, gaps,
+  transitions, titles, and generators - connected and disconnected ones
+  included, not just clips with a tracked effect. A multicam clip is listed
+  under the name Final Cut Pro's timeline shows.
 - Filter by effect (Retime, Optical Flow, Machine Learning, Stabilization,
   Magnetic Mask, Auto Mask, Tracker, Transform, Spatial Conform, Rate
   Conform, Crop, Distort, Composition), by clip type, by role, or by
@@ -111,8 +113,8 @@ extension is registered.
 ## Selecting Clips In The Timeline
 
 Clicking a row (or stepping with Up/Down) moves the playhead to the clip **and selects it in the timeline**, so you
-can act on it straight away. This works for ordinary clips, connected clips, titles, captions and clips inside a
-storyline.
+can act on it straight away. This works for ordinary clips, connected clips, multicam clips, titles, captions,
+clips inside a storyline and disconnected clips. Clips that share a name are told apart by their position and length.
 
 **One-time permission.** Selecting is done by a small helper inside Turnover called **Turnover Helper**. It has no
 window and no Dock icon, starts only when needed and quits by itself when idle. macOS needs your permission for it
@@ -126,10 +128,11 @@ once:
 Without the permission, nothing is lost: a click still moves the playhead, it just does not select the clip. If you
 chose Don't Allow, switch Turnover Helper on in the same list yourself.
 
-**Storylines.** Final Cut Pro does not let other apps see inside a storyline, so Turnover Helper reaches these clips
-with Final Cut's own Select Above/Below commands. That needs the **Inspector** to be showing, since it is how the
-clip is checked (a gap inside a storyline is selected too). If the exact clip cannot be confirmed (the Inspector is
-hidden, say), the whole storyline is selected and the status line tells you.
+**Storylines and disconnected clips.** Final Cut Pro does not let other apps see inside a storyline, or see
+disconnected clips at all, so Turnover Helper reaches these with Final Cut's own Select Above/Below commands. That
+needs the **Inspector** to be showing, since it is how the clip is checked (a gap inside a storyline is selected too).
+If a clip inside a storyline cannot be confirmed (the Inspector is hidden, say, or it is a gap at the very end of the
+storyline), the whole storyline is selected and the status line tells you.
 
 **The playhead line.** A thin line in the list shows where the playhead is, above the rows that start at the
 playhead, as in Final Cut's own Index. The highlighted row is the clip you selected, so the two can differ when
@@ -144,7 +147,9 @@ several clips start on the same frame.
   Auto Mask, Tracker, Transform, Spatial Conform, Rate Conform, Crop,
   Distort, Composition).
 - **Type filter**: All Types, Clip, Audio Only, Video Only, Sync Clip,
-  Multicam Clip, Compound Clip, Title, Generator. Title and Generator are
+  Multicam Clip, Compound Clip, Title, Generator, and below a line
+  **Unconnected Clips** (clips taken off the primary storyline with Final Cut Pro
+  13's Disconnect Clips; they are also tagged **Unconnected** in the list). Title and Generator are
   reported separately - both share the same underlying clip type in Final
   Cut Pro's own data, distinguished by the real Motion effect backing each
   one.
@@ -248,7 +253,8 @@ Metadata, Enabled, Features, Details, Title Text, Role, Audio Channel Roles`
 - Selecting in the timeline cannot read back which clip *you* selected there: the list
   follows the playhead for that, so when several clips start on the same frame the
   highlight can sit on another of them. Selecting a clip inside a storyline needs the
-  Inspector showing; without it the whole storyline is selected.
+  Inspector showing; without it the whole storyline is selected. A disconnected clip
+  needs it too.
 - Optical Flow, Machine Learning retime, Magnetic Mask, and Auto Mask
   analysis-cache checks are aggregate-only (see "Analysis Cache Check"
   above) - this is a confirmed limit of what Final Cut Pro's own cache

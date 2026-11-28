@@ -20,6 +20,7 @@ the first time, Control-click the app, choose **Open**, then confirm once.
 
 - Apple Silicon Mac, macOS 14 or later.
 - Final Cut Pro, for importing generated FCPXML results.
+- Reading a project straight from a library: Final Cut Pro 13 or later.
 - Node.js and required spreadsheet packages are bundled with the app - no
   separate runtime install needed.
 
@@ -40,11 +41,13 @@ background and installs them from **Turnover > Check for Updates...**.
 
 ### Basic Use
 
-Turnover Standalone works from an **FCPXML export**, not a live connection
-to Final Cut Pro:
+Turnover Standalone works from an **FCPXML** of your project, not a live
+connection to Final Cut Pro:
 
 1. In Final Cut Pro, export the project you want to work on as FCPXML
-   (File > Export XML), or export a `.fcpxmld` bundle.
+   (File > Export XML), or export a `.fcpxmld` bundle. With **Final Cut Pro 13
+   or later** you can skip the export: choose **Or read a project from a
+   library...** and pick the library and project (the library is not changed).
 2. Drag the `.fcpxml`/`.fcpxmld` into the Turnover window, or use **Choose
    File**. You can also drag a project directly from Final Cut Pro's own
    browser into the window - Turnover reads it the same way.
@@ -132,9 +135,9 @@ step and nothing that can go stale.
 ### What it shows
 
 - Every clip actually placed on the active timeline in one list - ordinary
-  clips, sync clips, multicam clips/angles, compound clips, storylines,
-  gaps, transitions, titles, and generators - not just clips with an effect
-  applied.
+  clips, sync clips, multicam clips, compound clips, still images, storylines,
+  gaps, transitions, titles, and generators, connected and disconnected ones
+  included - not just clips with an effect applied.
 - Filter by feature (Retime, Optical Flow, Machine Learning, Stabilization,
   Magnetic Mask, Auto Mask, Tracker, Transform, Spatial Conform, Rate
   Conform, Crop, Distort, Composition), by clip type, or by Enabled/
@@ -145,7 +148,8 @@ step and nothing that can go stale.
 ### Playhead sync and selection
 
 Click a clip in the list and Final Cut's playhead jumps to it **and the clip
-is selected in the timeline**, including clips inside a storyline. A small
+is selected in the timeline**, including multicam clips, clips inside a
+storyline and disconnected clips (the last two need the Inspector showing). A small
 helper inside Turnover, *Turnover Helper*, does the selecting; macOS asks you
 once to allow it, and the panel has a button for that. Move Final Cut's own
 playhead and the matching row selects itself, and a thin line in the list
@@ -226,7 +230,8 @@ Turnover Standalone.
   following, CSV export, and analysis-cache checking.
 - [Keyboard Shortcuts](docs/keyboard-shortcuts.md): every shortcut in the main
   window, the Burn-In Customizer and Timeline Index+.
-- Release notes: [v1.5.3](docs/release-notes-v1.5.3.md) ·
+- Release notes: [v1.5.4](docs/release-notes-v1.5.4.md) ·
+  [v1.5.3](docs/release-notes-v1.5.3.md) ·
   [v1.5.2](docs/release-notes-v1.5.2.md) ·
   [v1.5.1](docs/release-notes-v1.5.1.md) ·
   [v1.5.0](docs/release-notes-v1.5.0.md) ·

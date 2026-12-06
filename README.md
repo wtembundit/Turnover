@@ -230,7 +230,8 @@ Turnover Standalone.
   following, CSV export, and analysis-cache checking.
 - [Keyboard Shortcuts](docs/keyboard-shortcuts.md): every shortcut in the main
   window, the Burn-In Customizer and Timeline Index+.
-- Release notes: [v1.5.4](docs/release-notes-v1.5.4.md) ·
+- Release notes: [v1.5.5](docs/release-notes-v1.5.5.md) ·
+  [v1.5.4](docs/release-notes-v1.5.4.md) ·
   [v1.5.3](docs/release-notes-v1.5.3.md) ·
   [v1.5.2](docs/release-notes-v1.5.2.md) ·
   [v1.5.1](docs/release-notes-v1.5.1.md) ·
@@ -257,6 +258,9 @@ themselves: install v1.5.0 by hand once.
 Download page: https://wtembundit.github.io/Turnover/
 
 ## Support
+
+Found a problem? **Help > Report a Problem...** in Turnover saves a report and opens a GitHub issue for it
+(see [Reporting a Problem](docs/turnover-tools.md#-reporting-a-problem)).
 
 Turnover is free. If it saves you time, you can support its development on Ko-fi.
 

@@ -360,3 +360,22 @@ Output:
 Important notes:
 
 - Check the result after import, especially when you choose *Delete*; *Keep* or *Disable* are the safer first passes.
+
+## 🐞 Reporting a Problem
+
+**Help > Report a Problem...** saves a report as a `.zip` and opens a new issue on Turnover's GitHub page with the
+version and Mac filled in; drag the `.zip` into the issue. Turnover sends nothing by itself.
+
+- **What is in it:** what you write, the Turnover and macOS versions, the Final Cut Pro versions on the Mac, counts
+  that describe the open FCPXML (clips, titles, markers, frame rates...), the selected tool and its settings, and a log
+  of what Turnover did in this run and recent ones. The log never holds folder paths, and the open file's name is
+  taken out of error messages.
+- **Not responding and quitting unexpectedly:** Turnover notes when it stops responding for more than 2 seconds and
+  for how long, and the next launch says when it did not quit normally and offers to report it. These records stay on
+  your Mac until you choose **Clear History**.
+- **Options:** file and clip names (off unless ticked); the open FCPXML or another one you choose; the last run's tool
+  report and result (and, for Data Burn-In, the settings in use); macOS's own crash and hang reports for Turnover, with
+  your account and drive names removed. Attached files have their folder paths hidden (`file:///REDACTED/A001.mov`)
+  and bookmarks removed unless you untick **Hide folder paths**.
+- **GitHub issues are public.** Attach a project only if anyone may see it.
+- **Show Report** shows exactly what will be saved, with the list of files in the `.zip`.

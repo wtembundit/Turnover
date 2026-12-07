@@ -364,12 +364,17 @@ Important notes:
 ## 🐞 Reporting a Problem
 
 **Help > Report a Problem...** saves a report as a `.zip` and opens a new issue on Turnover's GitHub page with the
-version and Mac filled in; drag the `.zip` into the issue. Turnover sends nothing by itself.
+version and Mac filled in; drag the `.zip` into the issue. Turnover sends nothing by itself. In Final Cut Pro, the
+**Report a Problem...** button in Timeline Index+ opens the same window.
 
 - **What is in it:** what you write, the Turnover and macOS versions, the Final Cut Pro versions on the Mac, counts
   that describe the open FCPXML (clips, titles, markers, frame rates...), the selected tool and its settings, and a log
   of what Turnover did in this run and recent ones. The log never holds folder paths, and the open file's name is
   taken out of error messages.
+- **Timeline Index+ and Turnover Helper:** the last lines of their own logs, and the logs themselves in the `.zip`:
+  reading the project (how long, how many rows), each Locate and whether the clip got selected, how Turnover Helper
+  selected it or why it could not, and whether it has Accessibility permission. No project, event, library or clip
+  names, and no folder paths.
 - **Not responding and quitting unexpectedly:** Turnover notes when it stops responding for more than 2 seconds and
   for how long, and the next launch says when it did not quit normally and offers to report it. These records stay on
   your Mac until you choose **Clear History**.

@@ -234,6 +234,17 @@ Metadata, Enabled, Features, Details, Title Text, Role, Audio Channel Roles`
   Blend Mode change, a Retime speed/direction, a Crop value) in plain,
   human-readable form.
 
+## Reporting A Problem
+
+Click **Report a Problem...** at the bottom of the panel. Turnover opens (it does not need to be open first) with
+Help > Report a Problem ready: save the report and drag the `.zip` into a new GitHub issue. The report holds what
+Timeline Index+ did (reading the project, each Locate and whether the clip got selected) and what Turnover Helper did,
+without project, event, library or clip names and without folder paths. See
+[Reporting a Problem](turnover-tools.md#-reporting-a-problem) for the rest of what goes in.
+
+Right-click the button for **Copy Diagnostics**: this panel's own trail, which does name the project and library, for
+pasting when asked.
+
 ## Known Limits
 
 - Requires Final Cut Pro to have an open project - there is no
